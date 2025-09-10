@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "iyeO3akDig4=",
+  "success": true,
+  "projectFilePath": "/Users/Sina/Public/Projects/GitHub CarCenter/Refactor/CarCenter_Ref_ExpertService/Swagger.GateWay/Swagger.GateWay/Swagger.GateWay.csproj",
+  "expectedPackageFiles": [
+    "/Users/Sina/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/Users/Sina/.nuget/packages/microsoft.openapi/1.6.23/microsoft.openapi.1.6.23.nupkg.sha512",
+    "/Users/Sina/.nuget/packages/swashbuckle.aspnetcore/6.4.0/swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "/Users/Sina/.nuget/packages/swashbuckle.aspnetcore.swagger/8.1.4/swashbuckle.aspnetcore.swagger.8.1.4.nupkg.sha512",
+    "/Users/Sina/.nuget/packages/swashbuckle.aspnetcore.swaggergen/8.1.4/swashbuckle.aspnetcore.swaggergen.8.1.4.nupkg.sha512",
+    "/Users/Sina/.nuget/packages/swashbuckle.aspnetcore.swaggerui/8.1.4/swashbuckle.aspnetcore.swaggerui.8.1.4.nupkg.sha512"
+  ],
+  "logs": []
+}

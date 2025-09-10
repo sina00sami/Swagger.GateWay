@@ -1,0 +1,6 @@
+@Swagger.GateWay_HostAddress = http://localhost:5048
+
+GET {{Swagger.GateWay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

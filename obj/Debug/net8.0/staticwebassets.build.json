@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "m5qejfg88Lz+1QSIFgLq1lkQhlmLv5LEIu0EDm8FMtc=",
+  "Source": "Swagger.GateWay",
+  "BasePath": "_content/Swagger.GateWay",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
